@@ -133,8 +133,7 @@ const deletePost = async (req, res) => {
     try{
         const postId = req.params.id
         const post = await Post.findOneAndDelete({
-            _id: postId,
-            user: req.user.userId
+            _id: postId
         })
 
         if(!post){

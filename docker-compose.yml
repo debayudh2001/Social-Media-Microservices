@@ -11,7 +11,15 @@ services:
     environment:
       - REDIS_URI=redis://redis:6379
       - RABBITMQ_URI=amqp://rabbitmq:5672
+      - AUTH_SERVICE_URI=http://auth-service:3001
+      - POST_SERVICE_URI=http://post-service:3002
+      - MEDIA_SERVICE_URI=http://media-service:3003
+      - SEARCH_SERVICE_URI=http://search-service:3004
     depends_on:
+      - auth-service
+      - post-service
+      - media-service
+      - search-service
       - redis
       - rabbitmq
 
