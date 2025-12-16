@@ -26,7 +26,7 @@ const deletePostCopy = async data => {
         })
         logger.info(`Copy of post ${postId} deleted successfully ID: ${copy._id}`)
     }catch(err){
-        logger.error(`Error occured while deleting copy of post ${postId}`, err)
+        logger.error(`Error occured while deleting copy of post`, err)
     }
 }
 
